@@ -1,4 +1,3 @@
-/* Builds the finder from content.js, keeps a trail so Back works, and handles the menu and the copy button. */
 const finder = document.querySelector("#finder");
 const menuButton = document.querySelector("#menu-button");
 const nav = document.querySelector("#nav");
