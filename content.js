@@ -1,6 +1,4 @@
-/*
-  All the words and the branching live in this one file, so a question, an answer or a phone number can change without touching the code.
-*/
+
 const SCS = "https://miamioh.edu/life-at-miami/health-well-being/student-counseling-service";
 
 const quiz = {
